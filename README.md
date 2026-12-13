@@ -13,6 +13,12 @@ websites, mac apps, ai tools. also trying to see the world.
 
 Started with Garry's Mod scripts and a potato cannon, plus HTML and Cinema 4D. Then a long break. Then AI pulled me back, and in 2026 I built myself an AI lab: **one human, two agents, a studio that doesn't sleep.**
 
+## The room, in one minute
+
+<a href="https://dodon.one/"><img src="film-hook.gif" alt="Opening of the dodon.one film: a cloud of colourful characters turns into an ASCII portrait, the portrait becomes a cube that says hello@dodon.one, and the cube falls into the room of things." width="100%"></a>
+
+<!-- full film: drop dodon-film-github.mp4 here in the GitHub editor -->
+
 ## Things on the floor
 
 <table>
@@ -34,6 +40,7 @@ Started with Garry's Mod scripts and a potato cannon, plus HTML and Cinema 4D. T
       <b><a href="https://kristy.dodon.one/lullivelle/">LULLIVELLE</a></b> · a doll house for Kristy Yakimova<br>
       Creepy, cute, in seven languages. Walk in, meet the residents, reach the packing table. Her original art, no AI redraws.
     </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/kirilldodon2-ux/dodon-flip-cards"><img src="https://raw.githubusercontent.com/kirilldodon2-ux/dodon-flip-cards/main/media/cover.png" alt="Flip Cards: three printed cards, the middle one caught mid-turn"></a><br>
