@@ -19,6 +19,10 @@ Started with Garry's Mod scripts and a potato cannon, plus HTML and Cinema 4D. T
 
 <!-- full film: drop dodon-film-github.mp4 here in the GitHub editor -->
 
+
+https://github.com/user-attachments/assets/7e701727-9128-403f-b223-595977e903a6
+
+
 ## Things on the floor
 
 <table>
