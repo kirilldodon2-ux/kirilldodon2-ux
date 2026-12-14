@@ -57,6 +57,18 @@ https://github.com/user-attachments/assets/7e701727-9128-403f-b223-595977e903a6
       Corners that share one centre.
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://kirilldodon2-ux.github.io/morph-dock/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kirilldodon2-ux/morph-dock/main/media/ink.gif">
+          <img src="https://raw.githubusercontent.com/kirilldodon2-ux/morph-dock/main/media/glass.gif" alt="Morph Dock turns a button into a section menu as you scroll" width="100%">
+        </picture>
+      </a><br>
+      <b><a href="https://github.com/kirilldodon2-ux/morph-dock">Morph Dock</a></b> · Agent Skill · <a href="https://kirilldodon2-ux.github.io/morph-dock/">Live demo ↗</a><br>
+      A button that turns into a menu as you scroll.
+    </td>
+  </tr>
 </table>
 
 Also on the floor: **[masquerade](https://github.com/kirilldodon2-ux/masquerade)**, an AI fitting room I started in November 2025. A year later the big ones caught up.
