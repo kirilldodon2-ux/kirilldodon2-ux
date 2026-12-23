@@ -69,6 +69,13 @@ https://github.com/user-attachments/assets/7e701727-9128-403f-b223-595977e903a6
       A button that turns into a menu as you scroll.
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://kirilldodon2-ux.github.io/chalk-it/"><img src="https://raw.githubusercontent.com/kirilldodon2-ux/chalk-it/main/media/chalk-it.gif" alt="Chalk It at work: a pear, a cup and the words open late turn into chalk, a price gets a chalk ring, then the title and the install command" width="100%"></a><br>
+      <b><a href="https://github.com/kirilldodon2-ux/chalk-it">Chalk It</a></b> · Agent Skill · <a href="https://kirilldodon2-ux.github.io/chalk-it/">Live demo ↗</a><br>
+      Any icon, text or picture, in chalk.
+    </td>
+  </tr>
 </table>
 
 Also on the floor: **[masquerade](https://github.com/kirilldodon2-ux/masquerade)**, an AI fitting room I started in November 2025. A year later the big ones caught up.
