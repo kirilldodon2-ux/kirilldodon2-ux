@@ -17,10 +17,6 @@ Started with Garry's Mod scripts and a potato cannon, plus HTML and Cinema 4D. T
 
 <a href="https://dodon.one/"><img src="film-hook.gif" alt="Opening of the dodon.one film: a cloud of colourful characters turns into an ASCII portrait, the portrait becomes a cube that says hello@dodon.one, and the cube falls into the room of things." width="100%"></a>
 
-<!-- full film: drop dodon-film-github.mp4 here in the GitHub editor -->
-
-
-https://github.com/user-attachments/assets/7e701727-9128-403f-b223-595977e903a6
 
 
 ## Things on the floor
