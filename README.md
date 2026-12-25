@@ -9,6 +9,17 @@ Started with Garry's Mod scripts and a potato cannon, plus HTML and Cinema 4D. T
 
 **[walk into the room ↗](https://dodon.one/)** · **[say hello ↗](https://dodon.one/work-lab/)**
 
+## How the studio works
+
+<a href="https://github.com/kirilldodon2-ux/one-human-two-agents">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="grid/one-human-two-agents-still.svg">
+    <img src="grid/one-human-two-agents.svg" alt="1+2: Codex and Claude lead and check in turns. A human says no, they swap and try again. A human says yes, and the journal gets a row." width="100%">
+  </picture>
+</a><br><br>
+
+**[One human, two agents](https://github.com/kirilldodon2-ux/one-human-two-agents)**, the human-first system behind everything here. One memory for Claude Code and Codex, one journal, and nothing goes out without my yes. Plain files, open to everyone.
+
 ## Agent skills
 
 <a href="https://github.com/kirilldodon2-ux/morph-dock">
@@ -25,5 +36,3 @@ Started with Garry's Mod scripts and a potato cannon, plus HTML and Cinema 4D. T
 ## Things on the floor
 
 <p><a href="https://github.com/kirilldodon2-ux/SPIKE"><img src="grid/spike.webp" alt="SPIKE, a macOS app: music on the left, mirror on the right" width="33.33%"></a><a href="https://github.com/kirilldodon2-ux/blobby-cam"><img src="grid/blobby-cam.webp" alt="Blobby Cam, a macOS app: a few windows, a lot of face" width="33.33%"></a><a href="https://github.com/kirilldodon2-ux/masquerade"><img src="grid/masquerade.webp" alt="Masquerade: an outfit from a collage, an AI fitting room started in November 2025" width="33.33%"></a><a href="https://github.com/kirilldodon2-ux/Bitcoin-Radio-core"><img src="grid/bitcoin-radio.webp" alt="Bitcoin Radio: tune into the network" width="33.33%"></a><a href="https://kristy.dodon.one/lullivelle/"><img src="grid/kristy.webp" alt="Kristy: LULLIVELLE, a doll house website for Kristy Yakimova, with her original art" width="33.33%"></a><a href="https://dodon.one/work/nineoseven/"><img src="grid/907.webp" alt="907: an e-commerce front and the business back end behind it, a working demo for the clothing brand nineoseven" width="33.33%"></a></p>
-
-<sub>Claude Code and Codex build with me as peers. Short rules, checks in code, and anything public, irreversible or in my name waits for a human yes.</sub>
